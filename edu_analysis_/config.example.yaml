@@ -1,0 +1,27 @@
+image_folder: data/example
+output_folder: results
+dapi_suffix: "_ch00.tif"
+edu_suffix: "_ch02.tif"
+control_filenames:
+  - "WT-Con-01"
+  - "WT-Con-02"
+  - "WT-Con-03"
+nucleus:
+  blur_sigma: 1.0
+  rolling_ball_radius: 50
+  sauvola_window: 51
+  min_size: 15
+  watershed_footprint: 15
+  clear_border: true
+organoid:
+  blur_sigma: 20.0
+  min_size: 5000
+group_patterns:
+  WT-Con: "WT-Con"
+  G12D-Con: "G12D-Con"
+  WT-NS: "WT-NS"
+  G12D-NS: "G12D-NS"
+  WT-PI: "WT-PI"
+  G12D-PI: "G12D-PI"
+  WT-NS-PI: "WT-NS-PI"
+  G12D-NS-PI: "G12D-NS-PI"
